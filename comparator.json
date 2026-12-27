@@ -5,5 +5,10 @@
     "Erdos668.erdos_668.variants.four_points",
     "Erdos668.erdos_668.parts.ii"
   ],
-  "enable_nanoda": false
+  "enable_nanoda": false,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
 }
